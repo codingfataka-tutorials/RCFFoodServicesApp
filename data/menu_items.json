@@ -1,0 +1,12 @@
+{
+    "101": {
+        "item_name": "Veg Buger",
+        "price": 300,
+        "status": "Avaiable"
+    },
+    "102": {
+        "item_name": "Buger",
+        "price": 300,
+        "status": "UpComing"
+    }
+}
